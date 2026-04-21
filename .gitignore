@@ -1,0 +1,11 @@
+# Data files (too large for git)
+census-bureau.data
+census-bureau.columns
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
